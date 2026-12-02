@@ -36,7 +36,7 @@
     <PackageVersion Include="System.Collections.Immutable" Version="11.0.0" />
     <PackageVersion Include="System.ComponentModel.TypeConverter" Version="4.3.0" />
     <PackageVersion Include="System.Diagnostics.DiagnosticSource" Version="11.0.0" />
-    <PackageVersion Include="GitHubActionsTestLogger" Version="3.0.5" />
+    <PackageVersion Include="GitHubActionsTestLogger" Version="3.0.6" />
     <!--
       EF Core 11 moved its specification test assemblies to xUnit v3, so the provider tests have to follow.
       `xunit.v3.core`/`xunit.v3.assert` supersede the `xunit.core`/`xunit.assert` (v2) packages, and also replace
