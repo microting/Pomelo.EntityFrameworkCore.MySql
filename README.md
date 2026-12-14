@@ -1,6 +1,6 @@
 # Microting.EntityFrameworkCore.MySql
 
-[![Build status](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/actions/workflows/build.yml)
+[![Build status](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/actions/workflows/build.yml/badge.svg?branch=10.0-maint)](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/actions/workflows/build.yml)
 [![Stable release feed for official builds](https://img.shields.io/nuget/v/Microting.EntityFrameworkCore.MySql.svg?style=flat-square&label=Stable)](https://www.nuget.org/packages/Microting.EntityFrameworkCore.MySql/)
 
 `Microting.EntityFrameworkCore.MySql` is the most popular Entity Framework Core provider for MySQL compatible databases. It supports EF Core up to its latest version and uses [MySqlConnector](https://mysqlconnector.net/) for high-performance database server communication.
@@ -26,18 +26,18 @@ The following versions of MySqlConnector, EF Core, .NET (Core), .NET Standard an
 
 Release | Branch                                                                                           | MySqlConnector     | EF Core | .NET (Core) | .NET Standard | .NET Framework
 --- |--------------------------------------------------------------------------------------------------|--------------------|:-------:|:-----------:| :---: | :---:
-[10.0.16](https://www.nuget.org/packages/Microting.EntityFrameworkCore.MySql/10.0.16) | [master](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/tree/master)       | >= 2.6.2           |  10.0.16–10.0.x  |    10.0+     | - | -
-[10.0.14](https://www.nuget.org/packages/Microting.EntityFrameworkCore.MySql/10.0.14) | [master](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/tree/master)       | >= 2.6.2           |  10.0.14–10.0.999  |    10.0+     | - | -
-[10.0.13](https://www.nuget.org/packages/Microting.EntityFrameworkCore.MySql/10.0.13) | [master](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/tree/master)       | >= 2.5.0           |  10.0.x  |    10.0+     | - | -
-[10.0.12](https://www.nuget.org/packages/Microting.EntityFrameworkCore.MySql/10.0.12) | [master](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/tree/master)       | >= 2.5.0           |  10.0.x  |    10.0+     | - | -
-[10.0.11](https://www.nuget.org/packages/Microting.EntityFrameworkCore.MySql/10.0.11) | [master](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/tree/master)       | >= 2.5.0           |  10.0.x  |    10.0+     | - | -
-[10.0.10](https://www.nuget.org/packages/Microting.EntityFrameworkCore.MySql/10.0.10) | [master](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/tree/master)       | >= 2.5.0           |  10.0.x  |    10.0+     | - | -
-[10.0.8](https://www.nuget.org/packages/Microting.EntityFrameworkCore.MySql/10.0.8) | [master](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/tree/master)       | >= 2.5.0           |  10.0.x  |    10.0+     | - | -
-[10.0.7](https://www.nuget.org/packages/Microting.EntityFrameworkCore.MySql/10.0.7) | [master](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/tree/master)       | >= 2.5.0           |  10.0.x  |    10.0+     | - | -
-[10.0.6](https://www.nuget.org/packages/Microting.EntityFrameworkCore.MySql/10.0.6) | [master](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/tree/master)       | >= 2.5.0           |  10.0.x  |    10.0+     | - | -
-[10.0.5](https://www.nuget.org/packages/Microting.EntityFrameworkCore.MySql/10.0.5) | [master](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/tree/master)       | >= 2.5.0           |  10.0.x  |    10.0+     | - | -
-[10.0.3](https://www.nuget.org/packages/Microting.EntityFrameworkCore.MySql/10.0.3) | [master](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/tree/master)       | >= 2.5.0           |  10.0.x  |    10.0+     | - | -
-[9.0.8](https://www.nuget.org/packages/Microting.EntityFrameworkCore.MySql/9.0.8) | [master](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/tree/master)       | >= 2.4.0           |  9.0.x  |    9.0+     | - | -
+[10.0.16](https://www.nuget.org/packages/Microting.EntityFrameworkCore.MySql/10.0.16) | [10.0-maint](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/tree/10.0-maint)       | >= 2.6.2           |  10.0.16–10.0.999  |    10.0+     | - | -
+[10.0.14](https://www.nuget.org/packages/Microting.EntityFrameworkCore.MySql/10.0.14) | [v10.0.14](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/tree/v10.0.14)       | >= 2.6.2           |  10.0.14–10.0.999  |    10.0+     | - | -
+[10.0.13](https://www.nuget.org/packages/Microting.EntityFrameworkCore.MySql/10.0.13) | [v10.0.13](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/tree/v10.0.13)       | >= 2.5.0           |  10.0.x  |    10.0+     | - | -
+[10.0.12](https://www.nuget.org/packages/Microting.EntityFrameworkCore.MySql/10.0.12) | [v10.0.12](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/tree/v10.0.12)       | >= 2.5.0           |  10.0.x  |    10.0+     | - | -
+[10.0.11](https://www.nuget.org/packages/Microting.EntityFrameworkCore.MySql/10.0.11) | [v10.0.11](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/tree/v10.0.11)       | >= 2.5.0           |  10.0.x  |    10.0+     | - | -
+[10.0.10](https://www.nuget.org/packages/Microting.EntityFrameworkCore.MySql/10.0.10) | [v10.0.10](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/tree/v10.0.10)       | >= 2.5.0           |  10.0.x  |    10.0+     | - | -
+[10.0.8](https://www.nuget.org/packages/Microting.EntityFrameworkCore.MySql/10.0.8) | [v10.0.8](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/tree/v10.0.8)       | >= 2.5.0           |  10.0.x  |    10.0+     | - | -
+[10.0.7](https://www.nuget.org/packages/Microting.EntityFrameworkCore.MySql/10.0.7) | [v10.0.7](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/tree/v10.0.7)       | >= 2.5.0           |  10.0.x  |    10.0+     | - | -
+[10.0.6](https://www.nuget.org/packages/Microting.EntityFrameworkCore.MySql/10.0.6) | [v10.0.6](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/tree/v10.0.6)       | >= 2.5.0           |  10.0.x  |    10.0+     | - | -
+[10.0.5](https://www.nuget.org/packages/Microting.EntityFrameworkCore.MySql/10.0.5) | [v10.0.5](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/tree/v10.0.5)       | >= 2.5.0           |  10.0.x  |    10.0+     | - | -
+[10.0.3](https://www.nuget.org/packages/Microting.EntityFrameworkCore.MySql/10.0.3) | [v10.0.3](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/tree/v10.0.3)       | >= 2.5.0           |  10.0.x  |    10.0+     | - | -
+[9.0.8](https://www.nuget.org/packages/Microting.EntityFrameworkCore.MySql/9.0.8) | [v9.0.8](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/tree/v9.0.8)       | >= 2.4.0           |  9.0.x  |    9.0+     | - | -
 [8.0.3](https://www.nuget.org/packages/Microting.EntityFrameworkCore.MySql/8.0.3) | [8.0-maint](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/tree/8.0-maint) | >= 2.3.5           |  8.0.x  |    8.0+     | - | -
 [7.0.0](https://www.nuget.org/packages/Microting.EntityFrameworkCore.MySql/7.0.0) | [7.0-maint](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/tree/7.0-maint) | >= 2.2.5           |  7.0.x  |    6.0+     | - | -
 [6.0.3](https://www.nuget.org/packages/Microting.EntityFrameworkCore.MySql/6.0.3) | [6.0-maint](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/tree/6.0-maint) | >= 2.1.2           |  6.0.x  |    6.0+     | - | -
@@ -88,6 +88,7 @@ Currently tested versions are:
 
 Milestone | Status   | Release Date
 ----------|----------|-------------
+[10.0.16](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/releases/tag/v10.0.16) | Released | 2026-12-14
 10.0.14 | Released | 2026-10-29
 10.0.13 | Released | 2026-10-15
 10.0.12 | Released | 2026-09-17
@@ -132,7 +133,7 @@ All `.pdb` files use Source Link.
 Ensure that your `.csproj` file contains the following reference:
 
 ```xml
-<PackageReference Include="Microting.EntityFrameworkCore.MySql" Version="10.0.14" />
+<PackageReference Include="Microting.EntityFrameworkCore.MySql" Version="10.0.16" />
 ```
 
 ### 2. Services Configuration
@@ -171,7 +172,7 @@ View our [Configuration Options Wiki Page](https://github.com/microting/Pomelo.E
 
 ### 3. Sample Application
 
-Check out our [Integration Tests](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/tree/master/test/EFCore.MySql.IntegrationTests) for an example repository that includes an ASP.NET Core MVC Application.
+Check out our [Integration Tests](https://github.com/microting/Pomelo.EntityFrameworkCore.MySql/tree/10.0-maint/test/EFCore.MySql.IntegrationTests) for an example repository that includes an ASP.NET Core MVC Application.
 
 There are also many complete and concise console application samples posted in the issue section (some of them can be found by searching for `Program.cs`).
 
