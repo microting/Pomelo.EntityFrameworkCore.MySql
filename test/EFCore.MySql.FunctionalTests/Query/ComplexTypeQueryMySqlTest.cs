@@ -490,8 +490,8 @@ LEFT JOIN `ValuedCustomer` AS `v0` ON `v`.`OptionalCustomerId` = `v0`.`Id`
     public override async Task Project_struct_complex_type_via_required_navigation(bool async)
     {
         await base.Project_struct_complex_type_via_required_navigation(async);
-AssertSql(
-"""
+        AssertSql(
+        """
 SELECT `v0`.`ShippingAddress_AddressLine1`, `v0`.`ShippingAddress_AddressLine2`, `v0`.`ShippingAddress_ZipCode`, `v0`.`ShippingAddress_Country_Code`, `v0`.`ShippingAddress_Country_FullName`
 FROM `ValuedCustomerGroup` AS `v`
 INNER JOIN `ValuedCustomer` AS `v0` ON `v`.`RequiredCustomerId` = `v0`.`Id`
@@ -519,8 +519,8 @@ FROM (
     public override async Task Select_struct_complex_type(bool async)
     {
         await base.Select_struct_complex_type(async);
-AssertSql(
-"""
+        AssertSql(
+        """
 SELECT `v`.`ShippingAddress_AddressLine1`, `v`.`ShippingAddress_AddressLine2`, `v`.`ShippingAddress_ZipCode`, `v`.`ShippingAddress_Country_Code`, `v`.`ShippingAddress_Country_FullName`
 FROM `ValuedCustomer` AS `v`
 """);
@@ -551,8 +551,8 @@ FROM `ValuedCustomer` AS `v`
     public override async Task Select_struct_complex_type_Where(bool async)
     {
         await base.Select_struct_complex_type_Where(async);
-AssertSql(
-"""
+        AssertSql(
+        """
 SELECT `v`.`ShippingAddress_AddressLine1`, `v`.`ShippingAddress_AddressLine2`, `v`.`ShippingAddress_ZipCode`, `v`.`ShippingAddress_Country_Code`, `v`.`ShippingAddress_Country_FullName`
 FROM `ValuedCustomer` AS `v`
 WHERE `v`.`ShippingAddress_ZipCode` = 7728
@@ -562,8 +562,8 @@ WHERE `v`.`ShippingAddress_ZipCode` = 7728
     public override async Task Select_struct_complex_type_Distinct(bool async)
     {
         await base.Select_struct_complex_type_Distinct(async);
-AssertSql(
-"""
+        AssertSql(
+        """
 SELECT DISTINCT `v`.`ShippingAddress_AddressLine1`, `v`.`ShippingAddress_AddressLine2`, `v`.`ShippingAddress_ZipCode`, `v`.`ShippingAddress_Country_Code`, `v`.`ShippingAddress_Country_FullName`
 FROM `ValuedCustomer` AS `v`
 """);
@@ -584,8 +584,8 @@ WHERE ((`v`.`ShippingAddress_AddressLine1` = `v`.`BillingAddress_AddressLine1`) 
     public override async Task Struct_complex_type_equals_constant(bool async)
     {
         await base.Struct_complex_type_equals_constant(async);
-AssertSql(
-"""
+        AssertSql(
+        """
 SELECT `v`.`Id`, `v`.`Name`, `v`.`BillingAddress_AddressLine1`, `v`.`BillingAddress_AddressLine2`, `v`.`BillingAddress_ZipCode`, `v`.`BillingAddress_Country_Code`, `v`.`BillingAddress_Country_FullName`, `v`.`ShippingAddress_AddressLine1`, `v`.`ShippingAddress_AddressLine2`, `v`.`ShippingAddress_ZipCode`, `v`.`ShippingAddress_Country_Code`, `v`.`ShippingAddress_Country_FullName`
 FROM `ValuedCustomer` AS `v`
 WHERE ((((`v`.`ShippingAddress_AddressLine1` = '804 S. Lakeshore Road') AND `v`.`ShippingAddress_AddressLine2` IS NULL) AND (`v`.`ShippingAddress_ZipCode` = 38654)) AND (`v`.`ShippingAddress_Country_Code` = 'US')) AND (`v`.`ShippingAddress_Country_FullName` = 'United States')
@@ -696,8 +696,8 @@ WHERE `v0`.`Id` = 2
     public override async Task Concat_property_in_struct_complex_type(bool async)
     {
         await base.Concat_property_in_struct_complex_type(async);
-AssertSql(
-"""
+        AssertSql(
+        """
 SELECT `v`.`ShippingAddress_AddressLine1`
 FROM `ValuedCustomer` AS `v`
 UNION ALL
