@@ -23,6 +23,7 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        timeout-minutes: 5
       - name: Setup .NET SDK
         uses: actions/setup-dotnet@v4
         with:
@@ -127,6 +128,7 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        timeout-minutes: 5
       - name: Set additional variables
         shell: pwsh
         run: |
@@ -478,6 +480,7 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        timeout-minutes: 5
       - name: Setup .NET SDK
         uses: actions/setup-dotnet@v4
         with:
@@ -649,8 +652,7 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
+        timeout-minutes: 5
       - name: Download packages
         uses: actions/download-artifact@v4
         with:
@@ -670,7 +672,8 @@ jobs:
           fi
 
           # Version tags, newest first. `versionsort.suffix=-` sorts `v11.0.0-preview.1` before `v11.0.0`.
-          tags=$(git -c versionsort.suffix=- tag --list 'v*.*.*' --sort=-v:refname)
+          # Read from the remote, so the checkout can stay shallow: only the tag names are needed, not their history.
+          tags=$(git -c versionsort.suffix=- ls-remote --tags --refs --sort=-v:refname origin 'v*.*.*' | sed 's#.*refs/tags/##')
           args=(--verify-tag --title "$tag" --generate-notes)
 
           if [[ "$tag" == *-* ]]; then
