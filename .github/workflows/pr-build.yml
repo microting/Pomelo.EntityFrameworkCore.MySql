@@ -16,6 +16,12 @@ env:
   skipAllTests: false
   skipWindowsTests: false
   enableBenchmarks: true
+
+concurrency:
+  # Cancel superseded runs of the same PR; any other event gets its own run_id group and is never cancelled.
+  group: pr-build.yml-${{ github.event.pull_request.number || github.run_id }}  # file name, not github.workflow: another workflow has the same name
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   BuildAndTest:
     strategy:
@@ -102,6 +108,7 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        timeout-minutes: 5
       - name: Set additional variables
         shell: pwsh
         run: |

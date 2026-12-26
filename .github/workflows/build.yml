@@ -104,6 +104,7 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        timeout-minutes: 5
       - name: Set additional variables
         shell: pwsh
         run: |
@@ -511,6 +512,7 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        timeout-minutes: 5
 
       - name: Download All Benchmark Artifacts
         uses: actions/download-artifact@v4
@@ -588,6 +590,7 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        timeout-minutes: 5
       - name: Setup .NET SDK
         uses: actions/setup-dotnet@v4
         with:
