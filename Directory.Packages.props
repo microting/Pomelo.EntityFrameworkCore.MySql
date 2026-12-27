@@ -64,4 +64,13 @@
     <PackageVersion Include="System.Text.Json" Version="11.0.1" />
     <PackageVersion Include="BenchmarkDotNet" Version="0.15.8" />
   </ItemGroup>
+
+  <!-- Roslyn packages pin each other exactly. Microsoft.CodeAnalysis.CSharp.Features (used only with LocalEFCoreRepository)
+       has no 5.13.0 release yet, so in that mode keep the rest of Roslyn at its version. Remove once Features catches up. -->
+  <ItemGroup Condition="'$(LocalEFCoreRepository)' != ''">
+    <PackageVersion Update="Microsoft.CodeAnalysis" Version="5.12.0" />
+    <PackageVersion Update="Microsoft.CodeAnalysis.CSharp" Version="5.12.0" />
+    <PackageVersion Update="Microsoft.CodeAnalysis.CSharp.Workspaces" Version="5.12.0" />
+    <PackageVersion Update="Microsoft.CodeAnalysis.Workspaces.MSBuild" Version="5.12.0" />
+  </ItemGroup>
 </Project>
